@@ -1,0 +1,53 @@
+Module 1: Databricks Overview & Lakehouse in Practice
+What is Databricks?
+Lakehouse Architecture
+Data Lake vs Warehouse vs Lakehouse (hands on)
+Enterprise use cases
+Databricks pricing & compute basics (DBUs)
+Control Plane vs Data Plane 
+Photon engine 
+
+Module 2: Databricks Workspace & Environment
+Workspace navigation
+Notebooks (Python / SQL best practices)
+Clusters (All-purpose vs Jobs clusters)
+Cluster configuration basics
+Repos (Git integration)
+DBFS (Databricks File System)
+Secrets & environment setup
+Introduction to Unity Catalog 
+
+Module 3: Delta Lake Fundamentals
+What is Delta Lake?
+Delta Architecture
+ACID transactions in Lakehouse
+Schema enforcement
+Schema evolution
+Time Travel
+Managed vs External Delta tables
+Converting Parquet to Delta
+Partitioning strategies in Delta
+Vacuum & retention basics
+File compaction overview
+Brief reference to CAP 
+
+
+Module 4: Implementing Bronze Layer in Databricks
+Creating Delta tables
+Ingesting batch data
+Table properties
+Constraints
+Best practices for Bronze layer design
+
+
+By the end of this module, participants will understand Databricks architecture and the Lakehouse model, 
+navigate workspaces and clusters, 
+and manage Unity Catalog and secrets. 
+They will apply Delta Lake features such as ACID transactions, schema enforcement, Time Travel, and partitioning, and implement a scalable, production-ready Bronze layer on Azure.
+
+
+Azure Portal Access with Azure Databricks (Premium tier), 
+ADLS Gen2, 
+Microsoft Entra ID, 
+Azure Key Vault, 
+Azure Data Factory, Azure Event Hub, Azure Stream Analytics, Azure Synapse Analytics, Azure Monitor, Log Analytics Workspace, Azure Policy, Azure Resource Groups, Azure Resource Manager (ARM), Azure DevOps, Azure Storage Account, Microsoft Fabric Workspace, Azure Virtual Network, Network Security Groups, Private Endpoints
